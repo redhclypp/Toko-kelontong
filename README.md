@@ -1,4 +1,4 @@
-# README — Toko Kelontong Management System
+# Toko Kelontong Management System
 
 ```md
 # Toko Kelontong Management System
@@ -90,8 +90,8 @@ Contributions and feedback are welcome.
 
 ## 📬 Contact
 
-LinkedIn: add your linkedin here
+LinkedIn: www.linkedin.com/in/meysya-indah-calista-putri-5363bb322
+
 GitHub: [https://github.com/redhclypp](https://github.com/redhclypp)
 
-```
 ```
